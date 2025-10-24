@@ -1,0 +1,71 @@
+from abc import ABC , abstractmethod
+class Abcclass(ABC):
+    def show(self,x):
+        print("Passed value: ",x)
+def task(self):
+    print("we are inside abc")
+class test(Abcclass):
+    def task(self):
+        print("we are inside test class task")
+testobj = test()
+testobj.task()
+class animal(ABC):
+    def move(self):
+        pass
+class human(animal):
+    def move(self):
+        print("i can walk and run")
+class snake(animal):
+    def move(self):
+        print("i can crawl")
+class dog(animal):
+    def move(self):
+        print("i can walk and run")
+class lion(animal):
+    def move(self):
+        print("i can walk and run")
+r =human()
+r.move()
+
+s=snake()
+s.move()
+
+d=dog()
+d.move()
+
+l=lion()
+l.move()
+class ban():
+    def capital(self):
+        print("The capital of Bangladesh is Dhaka")
+    def language(self):
+        print("it's mother language is bangla")
+    def type(self):
+        print("It is a developing country")
+class USA():
+    def capital(self):
+        print("The capital of USA is Washington")
+    def language(self):
+        print("it's mother language is English")
+    def type(self):
+        print("It is a developed country")
+bangladesh=ban()
+usa=USA()
+
+for country in (bangladesh,USA):
+    country.capital()
+    country.language()
+    country.type()
+class veh:
+    def move(self):
+        print("It is moving")
+class car(veh):
+    def move(self):
+        print("It is driving in the road")
+class bike(veh):
+    def move(self):
+        print("It is driving in the road")    
+for v in [car(),bike()]:
+    v.move()
+    v.move()
+        
